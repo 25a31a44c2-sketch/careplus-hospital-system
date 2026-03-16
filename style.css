@@ -1,0 +1,204 @@
+/* ========================================
+   Custom Styles for CarePlus Hospital
+   Theme Colors: Blue (#2a72b0), White, Light Green (#d4edda)
+   ======================================== */
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ----- Global Heading Styles ----- */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #2a72b0;          /* Primary blue */
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    border-bottom: 3px solid #d4edda;  /* Light green underline */
+    padding-bottom: 0.5rem;
+    display: inline-block;
+    margin-bottom: 1.5rem;
+}
+h3 {
+    font-size: 1.75rem;
+    font-weight: 600;
+}
+h4 {
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+h5 {
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+h6 {
+    font-size: 1rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Adjust heading colors inside cards or with light backgrounds */
+.card h1, .card h2, .card h3, .card h4, .card h5, .card h6 {
+    color: #1e5a8a;  /* Slightly darker for contrast on white cards */
+}
+.bg-primary h1, .bg-primary h2, .bg-primary h3,
+.bg-primary h4, .bg-primary h5, .bg-primary h6,
+.bg-dark h1, .bg-dark h2, .bg-dark h3,
+.bg-dark h4, .bg-dark h5, .bg-dark h6 {
+    color: white;    /* White headings on dark/primary backgrounds */
+}
+
+/* Navbar brand & active link */
+.navbar-brand {
+    font-weight: 600;
+    color: #2a72b0 !important;
+    font-size: 1.5rem;
+}
+.nav-link.active {
+    color: #2a72b0 !important;
+    font-weight: 500;
+}
+
+/* Buttons & hover effects */
+.btn-primary {
+    background-color: #2a72b0;
+    border-color: #2a72b0;
+}
+.btn-primary:hover {
+    background-color: #1e5a8a;
+    border-color: #1e5a8a;
+}
+.btn-outline-primary {
+    color: #2a72b0;
+    border-color: #2a72b0;
+}
+.btn-outline-primary:hover {
+    background-color: #2a72b0;
+    color: #fff;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.1);
+}
+.card-title {
+    color: #2a72b0;
+    font-weight: 600;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+    padding: 60px 0;
+    border-radius: 0 0 50px 50px;
+}
+.hero h1 {
+    color: #0d3e6f;
+    font-weight: 700;
+}
+.emergency-badge {
+    background-color: #dc3545;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    display: inline-block;
+    font-size: 1.2rem;
+}
+
+/* Icons for services */
+.service-icon {
+    font-size: 2.5rem;
+    color: #2a72b0;
+    margin-bottom: 15px;
+}
+
+/* Tables */
+.table thead {
+    background-color: #2a72b0;
+    color: white;
+}
+.table thead th {
+    font-weight: 600;
+    font-size: 1rem;
+}
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #f8f9fa;
+}
+
+/* Footer */
+footer a:hover {
+    color: #2a72b0 !important;
+    text-decoration: underline !important;
+}
+footer h5 {
+    color: white;
+    font-weight: 600;
+    border-bottom: 2px solid #d4edda;
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+/* Doctor cards */
+.doctor-card .card-text i {
+    color: #2a72b0;
+    width: 20px;
+}
+
+/* Search bar section */
+.search-section {
+    background-color: #d4edda;
+    padding: 30px 0;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+/* Map placeholder */
+.map-placeholder {
+    background-color: #e9ecef;
+    height: 250px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6c757d;
+    font-size: 1.2rem;
+}
+
+/* Quick call buttons */
+.call-btn {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 15px;
+    font-size: 1.1rem;
+    border-radius: 50px;
+}
+
+/* Responsive heading sizes */
+@media (max-width: 768px) {
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.75rem; }
+    h3 { font-size: 1.5rem; }
+    h4 { font-size: 1.25rem; }
+    h5 { font-size: 1.1rem; }
+    h6 { font-size: 0.9rem; }
+}
